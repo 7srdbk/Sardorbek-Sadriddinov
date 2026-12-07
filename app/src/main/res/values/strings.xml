@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">ФактЧек ИИ</string>
+    <string name="nav_verify">Проверка</string>
+    <string name="nav_history">История</string>
+    <string name="nav_guide">Методика</string>
+
+    <string name="hero_badge">ДЕМО-РЕЖИМ ИИ • ТРЕБУЕТСЯ FIREBASE</string>
+    <string name="hero_title">Анализ новостей и фактов</string>
+    <string name="hero_subtitle">Проверяйте заголовки, статьи, ссылки и скриншоты на фейки, кликбейт и скрытые манипуляции.</string>
+
+    <string name="ai_firebase_notice_title">Демонстрационный режим ответа ИИ</string>
+    <string name="ai_firebase_notice_body">Функции ИИ-проверки сейчас возвращают шаблонные демонстрационные ответы. Для подключения реальной модели Gemini через Firebase AI Logic включите Firebase.</string>
+
+    <string name="input_headline_label">Заголовок или главное утверждение (необязательно)</string>
+    <string name="input_headline_hint">Например: Учёные заявили о запрете кофе...</string>
+    <string name="input_content_label">Текст новости, поста или цитата</string>
+    <string name="input_content_hint">Вставьте текст публикации или опишите новость, которую нужно проверить...</string>
+    <string name="input_source_label">Источник или ссылка (необязательно)</string>
+    <string name="input_source_hint">Например: https://news.example.ru или Telegram-канал</string>
+
+    <string name="btn_paste">Вставить</string>
+    <string name="btn_clear">Очистить</string>
+    <string name="btn_attach_image">Прикрепить скриншот</string>
+    <string name="btn_remove_image">Удалить изображение</string>
+    <string name="btn_analyze">Проверить достоверность</string>
+    <string name="analyzing_status">Анализируем утверждения и маркеры манипуляции...</string>
+
+    <string name="quick_samples_title">Быстрая проверка примеров</string>
+    <string name="error_empty_input">Введите текст новости, ссылку или прикрепите скриншот для проверки.</string>
+
+    <string name="report_title">Отчёт проверки</string>
+    <string name="report_back_cd">Назад</string>
+    <string name="report_share_cd">Поделиться отчётом</string>
+    <string name="report_credibility_label">Индекс доверия</string>
+    <string name="report_sensationalism_label">Сенсационность</string>
+    <string name="report_source_label">Оценка источника</string>
+    <string name="report_summary_title">Заключение анализа</string>
+    <string name="report_techniques_title">Обнаруженные техники манипуляции</string>
+    <string name="report_claims_title">Разбор ключевых утверждений</string>
+    <string name="report_steps_title">Чек-лист самостоятельной проверки</string>
+    <string name="report_followup_title">Уточняющие вопросы по отчёту</string>
+    <string name="report_followup_hint">Задайте вопрос о спорных деталях...</string>
+    <string name="report_followup_send_cd">Отправить вопрос</string>
+
+    <string name="history_title">Архив проверок</string>
+    <string name="history_search_hint">Поиск по заголовкам и источникам</string>
+    <string name="history_empty_title">Проверок пока нет</string>
+    <string name="history_empty_subtitle">Вставьте любую новость на вкладке «Проверка», чтобы получить детальный разбор и сохранить его в локальный архив.</string>
+    <string name="history_start_btn">Перейти к проверке</string>
+    <string name="history_clear_all">Очистить архив</string>
+
+    <string name="guide_title">Методика фактчекинга</string>
+    <string name="guide_subtitle">Признаки дезинформации, по которым система оценивает достоверность материалов.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ФактЧек ИИ",
+  "description": "Система обнаружения фейковых новостей, анализа манипуляций и проверки фактов с помощью ИИ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
